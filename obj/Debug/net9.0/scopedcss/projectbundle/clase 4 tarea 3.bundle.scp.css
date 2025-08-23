@@ -1,0 +1,49 @@
+/* _content/clase 4 tarea 3/Views/Shared/_Layout.cshtml.rz.scp.css */
+/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand[b-uxswbe3pnd] {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+a[b-uxswbe3pnd] {
+  color: #0077cc;
+}
+
+.btn-primary[b-uxswbe3pnd] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.nav-pills .nav-link.active[b-uxswbe3pnd], .nav-pills .show > .nav-link[b-uxswbe3pnd] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.border-top[b-uxswbe3pnd] {
+  border-top: 1px solid #e5e5e5;
+}
+.border-bottom[b-uxswbe3pnd] {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow[b-uxswbe3pnd] {
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy[b-uxswbe3pnd] {
+  font-size: 1rem;
+  line-height: inherit;
+}
+
+.footer[b-uxswbe3pnd] {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+}

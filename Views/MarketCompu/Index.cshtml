@@ -1,0 +1,41 @@
+@model IEnumerable<clase_4_tarea_3.Models.LaptopGamer>
+@{
+    ViewData["Instrument"] = "Mercado de Laptops Gamer";
+}
+
+<!-- Bootstrap CDN -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<div class="container py-4 bg-white rounded shadow-sm">
+    <h2 class="mb-4 text-primary">Listado de Laptops Gamer</h2>
+
+    <div class="mb-4 p-3 bg-light rounded">
+        <h3 class="text-secondary">Resumen</h3>
+        <p class="fs-5">Total de laptops disponibles: <span class="fw-bold">@Model.Count()</span></p>
+    </div>
+
+    <h3 class="mb-3 text-secondary">Detalles</h3>
+    <table class="table table-bordered table-hover align-middle bg-white">
+        <thead class="table-light">
+            <tr>
+                <th>Nombre</th>
+                <th>Modelo</th>
+                <th>Precio</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var laptop in Model)
+            {
+                <tr>
+                    <td>
+                        <a asp-controller="MarketCompu" asp-action="Details" asp-route-nombre="@laptop.Nombre" class="btn btn-link text-decoration-none">
+                        @laptop.Nombre
+                        </a>
+                    </td>
+                    <td>@laptop.Modelo</td>
+                    <td>@laptop.Precio.ToString("C")</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

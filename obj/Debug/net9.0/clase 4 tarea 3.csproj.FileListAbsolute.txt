@@ -1,0 +1,97 @@
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\bin\Debug\net9.0\appsettings.json
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\bin\Debug\net9.0\clase 4 tarea 3.staticwebassets.runtime.json
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\bin\Debug\net9.0\clase 4 tarea 3.staticwebassets.endpoints.json
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\bin\Debug\net9.0\clase 4 tarea 3.exe
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\bin\Debug\net9.0\clase 4 tarea 3.deps.json
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\bin\Debug\net9.0\clase 4 tarea 3.runtimeconfig.json
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\bin\Debug\net9.0\clase 4 tarea 3.dll
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\bin\Debug\net9.0\clase 4 tarea 3.pdb
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\clase 4 tarea 3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\clase 4 tarea 3.AssemblyInfoInputs.cache
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\clase 4 tarea 3.AssemblyInfo.cs
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\clase 4 tarea 3.csproj.CoreCompileInputs.cache
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\clase 4 tarea 3.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\clase 4 tarea 3.RazorAssemblyInfo.cache
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\clase 4 tarea 3.RazorAssemblyInfo.cs
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\clase 4 tarea 3.sourcelink.json
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\scopedcss\bundle\clase 4 tarea 3.styles.css
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\scopedcss\projectbundle\clase 4 tarea 3.bundle.scp.css
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\pzkeon5rxn-b9sayid5wm.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\b7wijho3rd-61n19gt1b8.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\x7dbjjdetz-xtxxf3hu2r.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\v7nl22ga7b-bqjiyaj88i.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\yq5gn9v3xs-c2jlpeoesf.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\bxekw2a45c-erw9l3u2r3.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\j1b2b8qvyz-aexeepp0ev.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\7n9ra61wa7-d7shbmvgxk.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\anwb6racnc-ausgxo2sd3.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\ehqjajiy2w-k8d9w2qqmf.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\97ezj0jd6u-cosvhxvwiu.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\v8c3tg5d1u-ub07r2b239.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\9q90io6nzn-fvhpjtyr6v.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\wjquetakyf-b7pk76d08c.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\v3qqx74yob-fsbi9cje9m.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\1p3yqwqn7z-rzd6atqjts.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\janpgeqt1o-ee0r1s7dh0.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\ycq4b338oc-dxx9fxp4il.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\s92mtcsuq3-jd9uben2k1.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\ag3jklzc7j-khv3u5hwcm.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\69fn98idbe-r4e9w2rdcm.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\12mc4wdzh7-lcd1t2u6c8.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\cue5zl5bfa-c2oey78nd0.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\ziur6jjuxy-tdbxkamptv.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\b6ao1nhlgz-j5mq2jizvt.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\ft59iiy22f-06098lyss8.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\5glzkk0w3b-nvvlpmu67g.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\ico67ajc45-s35ty4nyc5.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\dak4a6ihcb-pj5nd1wqec.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\hqpi3w3xkv-46ein0sx1k.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\cgigpb3rp9-v0zj4ognzu.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\acaw1smlz1-37tfw0ft22.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\epmni4jfhw-hrwsygsryq.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\qu7dwftq48-pk9g2wxc8p.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\ysvbu820je-ft3s53vfgj.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\8hnr7amsku-6cfz1n2cew.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\krwluown8b-6pdc2jztkx.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\vrlrpzb55a-493y06b0oq.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\5g4ntt3t6s-iovd86k7lj.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\dycvuk4tus-vr1egmr9el.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\06aaah484u-kbrnm935zg.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\es2wvzm2qo-jj8uyg4cgr.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\k69ioxn93n-y7v9cxd14o.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\wgafl6frpw-notf2xhcfb.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\rx31leqgtk-h1s4sie4z3.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\my5o5swvjr-63fj8s7r0e.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\su6j4n9ay1-0j3bgjxly4.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\l5xvi084rm-47otxtyo56.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\wj1ziuehdp-4v8eqarkd7.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\njccxpo3bb-356vix0kms.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\xalfq5b4as-83jwlth58m.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\3hkwiiryjh-mrlpezrjn3.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\trv96zsu52-lzl9nlhx6b.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\kd4b46j36b-ag7o75518u.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\kwia4pv0kv-x0q3zqp4vz.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\bsz0a7xdg4-0i3buxo5is.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\w6fajtwg96-o1o13a6vjx.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\vqj70pftiy-ttgo8qnofa.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\y8liuy53oi-2z0ns9nrw6.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\imnk69ihkd-muycvpuwrr.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\v0zwna7mdt-87fc7y1x7t.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\zvbgexud88-mlv21k5csn.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\ajtxjy4itu-ekanqibnto.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\compressed\kbkw9opjzt-ekanqibnto.gz
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\clase 4 tarea 3.dll
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\refint\clase 4 tarea 3.dll
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\clase 4 tarea 3.pdb
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\clase 4 tarea 3.genruntimeconfig.cache
+C:\Users\Fiorella\Desktop\clase 4 tarea 3\obj\Debug\net9.0\ref\clase 4 tarea 3.dll

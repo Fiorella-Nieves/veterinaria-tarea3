@@ -1,0 +1,30 @@
+@model clase_4_tarea_3.Models.LaptopGamer
+
+<!-- Bootstrap CDN -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6 bg-white rounded shadow p-4">
+            <h2 class="mb-4 text-primary">Detalles de la Laptop Gamer</h2>
+            <dl class="row">
+                <dt class="col-sm-4 text-secondary">Nombre:</dt>
+                <dd class="col-sm-8">@Model.Nombre</dd>
+
+                <dt class="col-sm-4 text-secondary">Modelo:</dt>
+                <dd class="col-sm-8">@Model.Modelo</dd>
+
+                <dt class="col-sm-4 text-secondary">Precio:</dt>
+                <dd class="col-sm-8">@Model.Precio.ToString("C")</dd>
+
+                <dt class="col-sm-4 text-secondary">Stock:</dt>
+                <dd class="col-sm-8">@Model.Stock</dd>
+
+                <dt class="col-sm-4 text-secondary">País de Origen:</dt>
+                <dd class="col-sm-8">@Model.PaísDeOrigen</dd>
+            </dl>
+            <a asp-action="Index" class="btn btn-outline-primary mt-3">Volver al listado</a>
+        </div>
+    </div>
+</div>
+
